@@ -1,0 +1,15 @@
+{
+  "lastUpdated": "2026-03-22T00:00:00Z",
+  "testflight": {
+    "minVersion": "1.0.0",
+    "minBuild": 1,
+    "downloadUrl": "https://testflight.apple.com/join/YOUR_CODE_HERE",
+    "message": "Please update to the latest beta version to continue using PawDaily."
+  },
+  "appstore": {
+    "minVersion": "1.0.0",
+    "minBuild": 1,
+    "downloadUrl": "https://apps.apple.com/app/idYOUR_APP_ID",
+    "message": "Please update PawDaily from the App Store to continue."
+  }
+}
